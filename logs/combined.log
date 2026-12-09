@@ -1699,3 +1699,150 @@
 2026-12-09T01:02:21.373Z [INFO]: 📁 Collections: 8
 2026-12-09T01:44:32.177Z [INFO]: [email] sent
 2026-12-09T01:56:40.939Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-09T04:02:01.017Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:02:01.020Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:02:01.020Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:02:02.754Z [INFO]: ==========================================
+2026-12-09T04:02:02.755Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:02:02.755Z [INFO]: ==========================================
+2026-12-09T04:02:02.756Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-00.tnlsfdv.mongodb.net
+2026-12-09T04:02:02.756Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:02:02.757Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:02:02.927Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:02:03.010Z [INFO]: 📁 Collections: 10
+2026-12-09T04:05:47.869Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:05:47.872Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:05:47.872Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:05:48.719Z [INFO]: ==========================================
+2026-12-09T04:05:48.719Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:05:48.720Z [INFO]: ==========================================
+2026-12-09T04:05:48.720Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-01.tnlsfdv.mongodb.net
+2026-12-09T04:05:48.720Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:05:48.721Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:05:48.860Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:05:49.188Z [INFO]: 📁 Collections: 10
+2026-12-09T04:16:12.580Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:16:12.583Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:16:12.583Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:16:13.548Z [INFO]: ==========================================
+2026-12-09T04:16:13.548Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:16:13.549Z [INFO]: ==========================================
+2026-12-09T04:16:13.549Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-01.tnlsfdv.mongodb.net
+2026-12-09T04:16:13.549Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:16:13.549Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:16:13.726Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:16:13.838Z [INFO]: 📁 Collections: 10
+2026-12-09T04:17:56.074Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:17:56.076Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:17:56.076Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:17:57.080Z [INFO]: ==========================================
+2026-12-09T04:17:57.081Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:17:57.081Z [INFO]: ==========================================
+2026-12-09T04:17:57.081Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-00.tnlsfdv.mongodb.net
+2026-12-09T04:17:57.082Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:17:57.082Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:17:57.274Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:17:57.339Z [INFO]: 📁 Collections: 10
+2026-12-09T04:20:40.296Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:20:40.298Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:20:40.298Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:20:41.350Z [INFO]: ==========================================
+2026-12-09T04:20:41.350Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:20:41.351Z [INFO]: ==========================================
+2026-12-09T04:20:41.351Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-02.tnlsfdv.mongodb.net
+2026-12-09T04:20:41.351Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:20:41.351Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:20:41.499Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:20:41.587Z [INFO]: 📁 Collections: 10
+2026-12-09T04:21:31.397Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:21:31.400Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:21:31.400Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:21:32.445Z [INFO]: ==========================================
+2026-12-09T04:21:32.445Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:21:32.445Z [INFO]: ==========================================
+2026-12-09T04:21:32.446Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-01.tnlsfdv.mongodb.net
+2026-12-09T04:21:32.446Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:21:32.446Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:21:32.702Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:21:32.801Z [INFO]: 📁 Collections: 10
+2026-12-09T04:21:37.027Z [WARN]: [admin.getProfile] no active admin found; returning empty profile
+2026-12-09T04:22:36.084Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:22:36.087Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:22:36.087Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:22:37.022Z [INFO]: ==========================================
+2026-12-09T04:22:37.022Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:22:37.022Z [INFO]: ==========================================
+2026-12-09T04:22:37.022Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-02.tnlsfdv.mongodb.net
+2026-12-09T04:22:37.023Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:22:37.023Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:22:37.188Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:22:37.579Z [INFO]: 📁 Collections: 10
+2026-12-09T04:23:02.597Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:23:02.599Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:23:02.600Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:23:03.488Z [INFO]: ==========================================
+2026-12-09T04:23:03.488Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:23:03.489Z [INFO]: ==========================================
+2026-12-09T04:23:03.489Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-02.tnlsfdv.mongodb.net
+2026-12-09T04:23:03.489Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:23:03.489Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:23:03.692Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:23:03.772Z [INFO]: 📁 Collections: 10
+2026-12-09T04:24:36.978Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:24:36.980Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:24:36.981Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:24:38.296Z [INFO]: ==========================================
+2026-12-09T04:24:38.296Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:24:38.296Z [INFO]: ==========================================
+2026-12-09T04:24:38.297Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-01.tnlsfdv.mongodb.net
+2026-12-09T04:24:38.297Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:24:38.297Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:24:38.455Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:24:38.533Z [INFO]: 📁 Collections: 10
+2026-12-09T04:24:57.775Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:24:57.778Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:24:57.778Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:24:58.633Z [INFO]: ==========================================
+2026-12-09T04:24:58.633Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:24:58.633Z [INFO]: ==========================================
+2026-12-09T04:24:58.634Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-02.tnlsfdv.mongodb.net
+2026-12-09T04:24:58.634Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:24:58.634Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:24:58.785Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:24:58.869Z [INFO]: 📁 Collections: 10
+2026-12-09T04:25:00.444Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-09T04:25:05.762Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:25:05.765Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:25:05.765Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:25:06.719Z [INFO]: ==========================================
+2026-12-09T04:25:06.719Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:25:06.719Z [INFO]: ==========================================
+2026-12-09T04:25:06.720Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-00.tnlsfdv.mongodb.net
+2026-12-09T04:25:06.720Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:25:06.720Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:25:06.865Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:25:06.981Z [INFO]: 📁 Collections: 10
+2026-12-09T04:27:46.640Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:27:46.643Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:27:46.643Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:27:47.664Z [INFO]: ==========================================
+2026-12-09T04:27:47.664Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:27:47.665Z [INFO]: ==========================================
+2026-12-09T04:27:47.665Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-01.tnlsfdv.mongodb.net
+2026-12-09T04:27:47.665Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:27:47.666Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:27:47.836Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:27:47.936Z [INFO]: 📁 Collections: 10
+2026-12-09T04:29:40.916Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T04:29:40.919Z [INFO]: 📦 Using database: MongoDB Atlas
+2026-12-09T04:29:40.919Z [INFO]: 📝 Connection URI: mongodb+srv://<credentials>@backendplatform.tnlsfdv.mongodb.net/portfolio?retryWrites=true&w=majority&appName=backendPlatform
+2026-12-09T04:29:41.959Z [INFO]: ==========================================
+2026-12-09T04:29:41.960Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T04:29:41.960Z [INFO]: ==========================================
+2026-12-09T04:29:41.961Z [INFO]: 🖥️ Host: ac-tsah79i-shard-00-02.tnlsfdv.mongodb.net
+2026-12-09T04:29:41.961Z [INFO]: 📊 Database: portfolio
+2026-12-09T04:29:41.961Z [INFO]: 🔢 Port: 27017
+2026-12-09T04:29:42.242Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T04:29:42.335Z [INFO]: 📁 Collections: 10
+2026-12-09T04:29:45.800Z [WARN]: [admin.getProfile] no admin found; returning empty profile
+2026-12-09T04:30:25.196Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...

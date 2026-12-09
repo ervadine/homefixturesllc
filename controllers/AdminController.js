@@ -39,9 +39,7 @@ function clientIp(req) {
   );
 }
 
-/* Tolerant body-parse for multipart fields.
- * Accepts object, JSON-string, or empty. Never throws unless the
- * string is clearly invalid AND the caller expected a structured value. */
+/* Tolerant body-parse for multipart fields. */
 function parseMultipartField(raw, field) {
   if (raw === undefined) return undefined;
   if (raw === null || raw === '') return null;
@@ -89,6 +87,31 @@ class AdminController {
 
       res.cookie(COOKIE_NAME, refreshToken, COOKIE_OPTS);
       return ok(res, { admin, accessToken, tokenType, expiresIn });
+    } catch (err) {
+      return next(err);
+    }
+  }
+
+  /* =========================================================
+   * GET /api/v1/admin/public/profile  — PUBLIC, NO AUTH
+   *
+   * Storefront-facing "contact identity". Returns ONLY safe
+   * fields. NEVER 404s — if no admin exists yet, responds
+   * 200 with { profile: null } so the UI can render a
+   * fallback instead of spamming the logs.
+   * ========================================================= */
+  static async getProfile(req, res, next) {
+    try {
+      const profile = await AdminService.getPublicProfile();
+
+      if (!profile) {
+        logger.warn('[admin.getProfile] no admin found; returning empty profile');
+        res.set('Cache-Control', 'public, max-age=30');
+        return ok(res, { profile: null });
+      }
+
+      res.set('Cache-Control', 'public, max-age=300');
+      return ok(res, { profile });
     } catch (err) {
       return next(err);
     }
@@ -186,12 +209,6 @@ class AdminController {
 
   /* =========================================================
    * PROFILE — UPDATE SELF (TEXT FIELDS ONLY)
-   * PATCH /api/v1/admin/auth/profile
-   *
-   * Accepts JSON OR multipart/form-data.
-   * If multipart, `address` may arrive as a JSON string.
-   * companyLogo is explicitly REJECTED here — use
-   * PATCH /api/v1/admin/auth/profile/logo instead.
    * ========================================================= */
   static async updateProfile(req, res, next) {
     try {
@@ -213,7 +230,6 @@ class AdminController {
         address:     parseMultipartField(raw.address, 'address'),
       };
 
-      // Strip keys that were never provided
       Object.keys(patch).forEach((k) => patch[k] === undefined && delete patch[k]);
 
       if (patch.email !== undefined) {
@@ -235,21 +251,12 @@ class AdminController {
 
   /* =========================================================
    * PROFILE — UPDATE COMPANY LOGO (self-service, isolated)
-   * PATCH /api/v1/admin/auth/profile/logo
-   *
-   * Content-Type: multipart/form-data
-   *   field `companyLogo`  → file to upload (replaces existing)
-   *
-   * Content-Type: application/json
-   *   { "companyLogo": null }            → remove logo
-   *   { "companyLogo": { url, publicId }} → set manually
    * ========================================================= */
   static async updateCompanyLogo(req, res, next) {
     try {
       const file = req.file || null;
       const patch = { ...(req.body || {}) };
 
-      // Multipart with no file but an explicit `remove=true` flag
       if (!file && (patch.remove === true || patch.remove === 'true')) {
         patch.companyLogo = null;
       }

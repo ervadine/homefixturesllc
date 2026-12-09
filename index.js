@@ -20,7 +20,7 @@ const app = express();
 const server = http.createServer(app);
 
 const PORT = Number(process.env.PORT) || 8280;
-const NODE_ENV = process.env.NODE_ENV || 'development';
+const NODE_ENV = String(process.env.NODE_ENV || 'development').trim();
 const API_PREFIX = '/api/v1';
 
 const isProduction = NODE_ENV.toLowerCase() === 'production';
@@ -38,18 +38,18 @@ connectDB().catch((error) => {
 // ============================================================
 // CORS CONFIGURATION
 // ============================================================
-// IMPORTANT:
-//   The frontend (src/api/api.js) uses `withCredentials: true` because the
-//   backend sets the refresh token as an httpOnly cookie. That REQUIRES:
-//     • credentials: true
-//     • an explicit origin (never '*')
-//     • Access-Control-Allow-Credentials: true in the response
+//   • credentials: true            → frontend uses withCredentials: true
+//   • explicit origin (never '*')  → required when credentials are on
+//   • bare domains auto-promoted   → `example.com` → `https://example.com`
 // ============================================================
 
 const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS || '')
   .split(',')
   .map((origin) => origin.trim().replace(/\/$/, ''))
-  .filter(Boolean);
+  .filter(Boolean)
+  .map((origin) =>
+    /^https?:\/\//i.test(origin) ? origin : `https://${origin}`
+  );
 
 // Fallback for local dev if env var is missing
 const allowedOrigins = ALLOWED_ORIGINS.length
@@ -59,6 +59,9 @@ const allowedOrigins = ALLOWED_ORIGINS.length
       'http://127.0.0.1:3000',
       'http://localhost:8280',
       'http://127.0.0.1:8280',
+      'https://homefixturesllc.onrender.com',
+      'https://hatianservicesmarketplace.com',
+      'https://www.hatianservicesmarketplace.com',
     ];
 
 console.log('🔄 Allowed CORS origins:', allowedOrigins);
@@ -86,7 +89,7 @@ const corsOptions = {
     return callback(new Error(`Not allowed by CORS: ${origin}`));
   },
 
-  credentials: true, // ← REQUIRED because the frontend sends cookies
+  credentials: true,
 
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
 
@@ -193,14 +196,6 @@ app.get(API_PREFIX, (req, res) => {
 // ============================================================
 // RECURSIVE ROUTE LOADER
 // ============================================================
-// Sorting rule inside each directory:
-//   1. public.js   — mounted at <base>/public  (must come BEFORE index.js)
-//   2. index.js    — mounted at <base>
-//   3. everything else alphabetically
-//
-// This guarantees /api/v1/category/public is matched by the public
-// router before the admin /:id catch-all can intercept it.
-// ============================================================
 
 const routeDirectory = path.join(__dirname, 'routes');
 
@@ -292,10 +287,8 @@ app.use((error, req, res, next) => {
     console.error(error.stack);
   }
 
-  // Preserve HttpError status codes and payload shapes
   const statusCode = error.statusCode || error.status || 500;
 
-  // CORS errors surface as a 403 instead of a generic 500
   if (typeof error.message === 'string' && error.message.startsWith('Not allowed by CORS')) {
     return res.status(403).json({
       success: false,
@@ -307,7 +300,6 @@ app.use((error, req, res, next) => {
     });
   }
 
-  // Backend controllers throw HttpError with .toJSON()
   if (typeof error.toJSON === 'function') {
     return res.status(statusCode).json(error.toJSON());
   }

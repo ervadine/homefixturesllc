@@ -10,7 +10,8 @@ const logger        = require('../../config/logger.config');
 const UploadService = require('../upload/UploadService');
 
 const ROLES = Object.freeze({ ADMIN: 'admin', SUPER_ADMIN: 'superadmin' });
-
+const PUBLIC_PROFILE_FIELDS =
+  '_id name email phone companyName companyLogo address';
 const MAX_LOGIN_ATTEMPTS = 5;
 const LOCK_MINUTES        = 15;
 const RESET_TOKEN_TTL_MIN = 30;
@@ -110,9 +111,7 @@ function parseMaybeJson(input, field) {
   return null;
 }
 
-/* Normalize a {url, publicId} companyLogo patch.
- * Returns `undefined` if the caller did NOT touch companyLogo at all,
- * an object (possibly with null url/publicId) if they did. */
+/* Normalize a {url, publicId} companyLogo patch. */
 function normalizeCompanyLogo(input) {
   if (input === undefined) return undefined;
   if (input === null) return { url: null, publicId: null };
@@ -128,7 +127,7 @@ function normalizeCompanyLogo(input) {
   };
 }
 
-/* Normalize an address patch (same contract as normalizeCompanyLogo). */
+/* Normalize an address patch. */
 function normalizeAddress(input) {
   if (input === undefined) return undefined;
   if (input === null) return null;
@@ -144,8 +143,7 @@ function normalizeAddress(input) {
   };
 }
 
-/* Upload a companyLogo (if a file was provided) and return
- * { companyLogo, uploaded } so callers can roll back on failure. */
+/* Upload a companyLogo (if a file was provided). */
 async function uploadCompanyLogoIfPresent(file, req) {
   if (!file) return { companyLogo: undefined, uploaded: null };
 
@@ -449,9 +447,6 @@ class AdminService {
 
   /* =========================================================
    * UPDATE PROFILE (self-service, TEXT FIELDS ONLY)
-   *
-   * Handles: name, email, phone, companyName, address
-   * Does NOT handle companyLogo — see updateCompanyLogo().
    * ========================================================= */
   static async updateProfile(adminId, patch = {}) {
     assertObjectId(adminId);
@@ -529,13 +524,6 @@ class AdminService {
 
   /* =========================================================
    * UPDATE COMPANY LOGO (self-service, isolated)
-   *
-   * Three modes, decided by what the caller passes:
-   *   • file provided          → upload new, replace, delete old
-   *   • patch.companyLogo==null → remove logo entirely
-   *   • patch.companyLogo=object → set/overwrite manually
-   *
-   * Never touches other profile fields.
    * ========================================================= */
   static async updateCompanyLogo(adminId, patch = {}, { file = null, req = null } = {}) {
     assertObjectId(adminId);
@@ -546,20 +534,17 @@ class AdminService {
     }
     const oldLogo = current.companyLogo || null;
 
-    let nextLogo     = undefined; // what we'll write
-    let uploadedLogo = null;      // for rollback
+    let nextLogo     = undefined;
+    let uploadedLogo = null;
 
-    /* ── Mode 1: file upload ─────────────────────────────── */
     if (file) {
       const result = await uploadCompanyLogoIfPresent(file, req);
       uploadedLogo = result.uploaded;
       nextLogo     = result.companyLogo;
     }
-    /* ── Mode 2: explicit removal ────────────────────────── */
     else if (patch.companyLogo === null) {
       nextLogo = { url: null, publicId: null };
     }
-    /* ── Mode 3: explicit object ─────────────────────────── */
     else if (patch.companyLogo !== undefined) {
       const normalized = normalizeCompanyLogo(patch.companyLogo);
       if (normalized === undefined) {
@@ -588,7 +573,6 @@ class AdminService {
         throw new HttpError('Administrator not found.', 404, { code: 'ADMIN_NOT_FOUND' });
       }
 
-      // Clean up the OLD asset (only if it actually changed).
       if (oldLogo?.publicId && oldLogo.publicId !== updated?.companyLogo?.publicId) {
         cleanupUploadedAsset(oldLogo, 'old admin logo');
       }
@@ -599,7 +583,6 @@ class AdminService {
         roles: [updated.role || ROLES.ADMIN],
       };
     } catch (error) {
-      // Roll back the freshly uploaded asset if the write failed.
       if (uploadedLogo?.publicId) {
         cleanupUploadedAsset(uploadedLogo, 'orphaned admin logo');
       }
@@ -655,7 +638,6 @@ class AdminService {
     const addr = normalizeAddress(patch.address);
     if (addr !== undefined) allowed.address = addr;
 
-    /* ── Upload flow ──────────────────────────────────────── */
     let oldLogo      = null;
     let uploadedLogo = null;
 
@@ -674,7 +656,6 @@ class AdminService {
       throw new HttpError('No updatable fields provided.', 400, { code: 'NO_FIELDS' });
     }
 
-    // Guard: never demote the last superadmin.
     if (allowed.role === ROLES.ADMIN) {
       const supers = await Admin.countDocuments({ role: ROLES.SUPER_ADMIN, _id: { $ne: id } });
       if (supers === 0) {
@@ -800,6 +781,58 @@ class AdminService {
       refreshToken: rawRefresh,
       expiresIn:    pair.expiresIn,
       tokenType:    pair.tokenType,
+    };
+  }
+
+  /* =========================================================
+   * PUBLIC PROFILE (safe projection, NEVER throws)
+   *
+   * This endpoint is PUBLIC — no auth. It is used by the
+   * storefront for "contact us", footer, invoices, etc.
+   *
+   * Lookup order:
+   *   1. Active superadmin (oldest first)
+   *   2. Any active admin (oldest first)
+   *   3. Any admin at all (handles legacy docs missing isActive)
+   *
+   * Returns `null` when the collection is empty so the
+   * controller can respond 200 with `{ profile: null }`
+   * instead of spamming 404s on every page load.
+   * ========================================================= */
+  static async getPublicProfile() {
+    let admin = await Admin
+      .findOne({ isActive: true, role: ROLES.SUPER_ADMIN })
+      .select(PUBLIC_PROFILE_FIELDS)
+      .sort({ createdAt: 1 })
+      .lean();
+
+    if (!admin) {
+      admin = await Admin
+        .findOne({ isActive: true })
+        .select(PUBLIC_PROFILE_FIELDS)
+        .sort({ createdAt: 1 })
+        .lean();
+    }
+
+    if (!admin) {
+      // Legacy / fresh-DB fallback — still never throw for a public endpoint.
+      admin = await Admin
+        .findOne({})
+        .select(PUBLIC_PROFILE_FIELDS)
+        .sort({ createdAt: 1 })
+        .lean();
+    }
+
+    if (!admin) return null;
+
+    return {
+      _id:         admin._id,
+      name:        admin.name        || '',
+      email:       admin.email       || '',
+      phone:       admin.phone       || '',
+      companyName: admin.companyName || '',
+      companyLogo: admin.companyLogo || null,
+      address:     admin.address     || null,
     };
   }
 }
