@@ -1,0 +1,1701 @@
+2026-12-06T20:50:02.095Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-06T20:50:02.097Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-06T20:50:02.098Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-06T20:50:02.511Z [INFO]: ==========================================
+2026-12-06T20:50:02.511Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-06T20:50:02.512Z [INFO]: ==========================================
+2026-12-06T20:50:02.512Z [INFO]: 🖥️ Host: localhost
+2026-12-06T20:50:02.512Z [INFO]: 📊 Database: homefixtures
+2026-12-06T20:50:02.512Z [INFO]: 🔢 Port: 27017
+2026-12-06T20:50:02.530Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-06T20:50:02.533Z [INFO]: 📁 Collections: 0
+2026-12-06T21:14:42.827Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-06T21:14:42.830Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-06T21:14:42.830Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-06T21:14:43.257Z [INFO]: ==========================================
+2026-12-06T21:14:43.258Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-06T21:14:43.258Z [INFO]: ==========================================
+2026-12-06T21:14:43.258Z [INFO]: 🖥️ Host: localhost
+2026-12-06T21:14:43.258Z [INFO]: 📊 Database: homefixtures
+2026-12-06T21:14:43.258Z [INFO]: 🔢 Port: 27017
+2026-12-06T21:14:43.271Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-06T21:14:43.278Z [INFO]: 📁 Collections: 7
+2026-12-06T21:14:48.681Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-06T21:14:48.684Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-06T21:14:48.684Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-06T21:14:49.114Z [INFO]: ==========================================
+2026-12-06T21:14:49.114Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-06T21:14:49.114Z [INFO]: ==========================================
+2026-12-06T21:14:49.115Z [INFO]: 🖥️ Host: localhost
+2026-12-06T21:14:49.115Z [INFO]: 📊 Database: homefixtures
+2026-12-06T21:14:49.115Z [INFO]: 🔢 Port: 27017
+2026-12-06T21:14:49.136Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-06T21:14:49.139Z [INFO]: 📁 Collections: 7
+2026-12-06T21:15:05.914Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-06T21:15:05.916Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-06T21:15:05.916Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-06T21:15:06.381Z [INFO]: ==========================================
+2026-12-06T21:15:06.381Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-06T21:15:06.382Z [INFO]: ==========================================
+2026-12-06T21:15:06.382Z [INFO]: 🖥️ Host: localhost
+2026-12-06T21:15:06.382Z [INFO]: 📊 Database: homefixtures
+2026-12-06T21:15:06.382Z [INFO]: 🔢 Port: 27017
+2026-12-06T21:15:06.402Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-06T21:15:06.405Z [INFO]: 📁 Collections: 7
+2026-12-06T21:15:13.240Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-06T21:15:13.243Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-06T21:15:13.243Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-06T21:15:13.665Z [INFO]: ==========================================
+2026-12-06T21:15:13.665Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-06T21:15:13.665Z [INFO]: ==========================================
+2026-12-06T21:15:13.665Z [INFO]: 🖥️ Host: localhost
+2026-12-06T21:15:13.666Z [INFO]: 📊 Database: homefixtures
+2026-12-06T21:15:13.666Z [INFO]: 🔢 Port: 27017
+2026-12-06T21:15:13.678Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-06T21:15:13.683Z [INFO]: 📁 Collections: 7
+2026-12-06T21:15:36.306Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-06T21:15:36.308Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-06T21:15:36.308Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-06T21:15:36.830Z [INFO]: ==========================================
+2026-12-06T21:15:36.831Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-06T21:15:36.831Z [INFO]: ==========================================
+2026-12-06T21:15:36.831Z [INFO]: 🖥️ Host: localhost
+2026-12-06T21:15:36.831Z [INFO]: 📊 Database: homefixtures
+2026-12-06T21:15:36.832Z [INFO]: 🔢 Port: 27017
+2026-12-06T21:15:36.853Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-06T21:15:36.857Z [INFO]: 📁 Collections: 7
+2026-12-06T21:15:41.579Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-06T21:15:41.582Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-06T21:15:41.583Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-06T21:15:42.149Z [INFO]: ==========================================
+2026-12-06T21:15:42.149Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-06T21:15:42.149Z [INFO]: ==========================================
+2026-12-06T21:15:42.150Z [INFO]: 🖥️ Host: localhost
+2026-12-06T21:15:42.150Z [INFO]: 📊 Database: homefixtures
+2026-12-06T21:15:42.150Z [INFO]: 🔢 Port: 27017
+2026-12-06T21:15:42.163Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-06T21:15:42.168Z [INFO]: 📁 Collections: 7
+2026-12-06T21:15:56.070Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-06T21:15:56.073Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-06T21:15:56.073Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-06T21:15:56.638Z [INFO]: ==========================================
+2026-12-06T21:15:56.638Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-06T21:15:56.638Z [INFO]: ==========================================
+2026-12-06T21:15:56.639Z [INFO]: 🖥️ Host: localhost
+2026-12-06T21:15:56.639Z [INFO]: 📊 Database: homefixtures
+2026-12-06T21:15:56.639Z [INFO]: 🔢 Port: 27017
+2026-12-06T21:15:56.652Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-06T21:15:56.658Z [INFO]: 📁 Collections: 8
+2026-12-06T21:16:00.966Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-06T21:16:00.969Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-06T21:16:00.969Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-06T21:16:01.396Z [INFO]: ==========================================
+2026-12-06T21:16:01.396Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-06T21:16:01.397Z [INFO]: ==========================================
+2026-12-06T21:16:01.397Z [INFO]: 🖥️ Host: localhost
+2026-12-06T21:16:01.397Z [INFO]: 📊 Database: homefixtures
+2026-12-06T21:16:01.397Z [INFO]: 🔢 Port: 27017
+2026-12-06T21:16:01.409Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-06T21:16:01.414Z [INFO]: 📁 Collections: 8
+2026-12-06T23:22:12.581Z [WARN]: 🟠 MongoDB disconnected.
+2026-12-06T23:22:22.599Z [INFO]: 🟢 MongoDB connection established.
+2026-12-06T23:22:22.599Z [INFO]: 🟢 MongoDB reconnected.
+2026-12-07T00:05:43.903Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T00:05:43.905Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T00:05:43.905Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T00:05:44.461Z [INFO]: ==========================================
+2026-12-07T00:05:44.461Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T00:05:44.461Z [INFO]: ==========================================
+2026-12-07T00:05:44.461Z [INFO]: 🖥️ Host: localhost
+2026-12-07T00:05:44.462Z [INFO]: 📊 Database: homefixtures
+2026-12-07T00:05:44.462Z [INFO]: 🔢 Port: 27017
+2026-12-07T00:05:44.474Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T00:05:44.482Z [INFO]: 📁 Collections: 8
+2026-12-07T00:05:50.645Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T00:05:50.647Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T00:05:50.647Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T00:05:51.087Z [INFO]: ==========================================
+2026-12-07T00:05:51.087Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T00:05:51.088Z [INFO]: ==========================================
+2026-12-07T00:05:51.088Z [INFO]: 🖥️ Host: localhost
+2026-12-07T00:05:51.088Z [INFO]: 📊 Database: homefixtures
+2026-12-07T00:05:51.088Z [INFO]: 🔢 Port: 27017
+2026-12-07T00:05:51.102Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T00:05:51.107Z [INFO]: 📁 Collections: 8
+2026-12-07T00:06:20.814Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T00:06:20.817Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T00:06:20.817Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T00:06:21.261Z [INFO]: ==========================================
+2026-12-07T00:06:21.261Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T00:06:21.261Z [INFO]: ==========================================
+2026-12-07T00:06:21.261Z [INFO]: 🖥️ Host: localhost
+2026-12-07T00:06:21.261Z [INFO]: 📊 Database: homefixtures
+2026-12-07T00:06:21.262Z [INFO]: 🔢 Port: 27017
+2026-12-07T00:06:21.274Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T00:06:21.282Z [INFO]: 📁 Collections: 8
+2026-12-07T00:07:14.043Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T00:07:14.046Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T00:07:14.046Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T00:07:14.555Z [INFO]: ==========================================
+2026-12-07T00:07:14.555Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T00:07:14.556Z [INFO]: ==========================================
+2026-12-07T00:07:14.556Z [INFO]: 🖥️ Host: localhost
+2026-12-07T00:07:14.556Z [INFO]: 📊 Database: homefixtures
+2026-12-07T00:07:14.556Z [INFO]: 🔢 Port: 27017
+2026-12-07T00:07:14.569Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T00:07:14.575Z [INFO]: 📁 Collections: 8
+2026-12-07T00:08:15.246Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T00:08:15.249Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T00:08:15.249Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T00:08:15.732Z [INFO]: ==========================================
+2026-12-07T00:08:15.733Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T00:08:15.733Z [INFO]: ==========================================
+2026-12-07T00:08:15.733Z [INFO]: 🖥️ Host: localhost
+2026-12-07T00:08:15.733Z [INFO]: 📊 Database: homefixtures
+2026-12-07T00:08:15.733Z [INFO]: 🔢 Port: 27017
+2026-12-07T00:08:15.746Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T00:08:15.753Z [INFO]: 📁 Collections: 8
+2026-12-07T01:03:32.543Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:03:32.545Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:03:32.545Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:03:33.037Z [INFO]: ==========================================
+2026-12-07T01:03:33.037Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:03:33.038Z [INFO]: ==========================================
+2026-12-07T01:03:33.038Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:03:33.038Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:03:33.038Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:03:33.050Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:03:33.057Z [INFO]: 📁 Collections: 8
+2026-12-07T01:14:26.699Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:14:26.701Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:14:26.702Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:14:27.212Z [INFO]: ==========================================
+2026-12-07T01:14:27.212Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:14:27.212Z [INFO]: ==========================================
+2026-12-07T01:14:27.212Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:14:27.213Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:14:27.213Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:14:27.226Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:14:27.232Z [INFO]: 📁 Collections: 8
+2026-12-07T01:14:31.086Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-07T01:14:37.560Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:14:37.562Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:14:37.563Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:14:37.981Z [INFO]: ==========================================
+2026-12-07T01:14:37.982Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:14:37.982Z [INFO]: ==========================================
+2026-12-07T01:14:37.982Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:14:37.982Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:14:37.982Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:14:37.996Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:14:38.002Z [INFO]: 📁 Collections: 8
+2026-12-07T01:26:51.122Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:26:51.124Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:26:51.124Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:26:52.461Z [INFO]: ==========================================
+2026-12-07T01:26:52.462Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:26:52.462Z [INFO]: ==========================================
+2026-12-07T01:26:52.462Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:26:52.462Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:26:52.462Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:26:52.475Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:26:52.481Z [INFO]: 📁 Collections: 8
+2026-12-07T01:27:19.293Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:27:19.296Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:27:19.296Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:27:19.741Z [INFO]: ==========================================
+2026-12-07T01:27:19.741Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:27:19.742Z [INFO]: ==========================================
+2026-12-07T01:27:19.742Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:27:19.742Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:27:19.742Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:27:19.755Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:27:19.761Z [INFO]: 📁 Collections: 8
+2026-12-07T01:33:22.089Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-07T01:33:29.056Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:33:29.058Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:33:29.058Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:33:29.478Z [INFO]: ==========================================
+2026-12-07T01:33:29.478Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:33:29.479Z [INFO]: ==========================================
+2026-12-07T01:33:29.479Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:33:29.479Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:33:29.479Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:33:29.493Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:33:29.499Z [INFO]: 📁 Collections: 8
+2026-12-07T01:37:18.107Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-07T01:37:30.285Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:38:02.183Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:38:02.186Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:38:02.186Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:38:02.601Z [INFO]: ==========================================
+2026-12-07T01:38:02.601Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:38:02.602Z [INFO]: ==========================================
+2026-12-07T01:38:02.602Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:38:02.602Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:38:02.602Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:38:02.615Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:38:02.622Z [INFO]: 📁 Collections: 8
+2026-12-07T01:47:55.101Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:47:55.104Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:47:55.104Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:47:55.603Z [INFO]: ==========================================
+2026-12-07T01:47:55.603Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:47:55.603Z [INFO]: ==========================================
+2026-12-07T01:47:55.603Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:47:55.603Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:47:55.604Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:47:55.617Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:47:55.624Z [INFO]: 📁 Collections: 8
+2026-12-07T01:48:12.408Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-07T01:48:18.175Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:48:18.178Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:48:18.178Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:48:18.627Z [INFO]: ==========================================
+2026-12-07T01:48:18.628Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:48:18.628Z [INFO]: ==========================================
+2026-12-07T01:48:18.628Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:48:18.628Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:48:18.628Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:48:18.641Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:48:18.646Z [INFO]: 📁 Collections: 8
+2026-12-07T01:52:28.011Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:52:28.013Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:52:28.014Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:52:28.455Z [INFO]: ==========================================
+2026-12-07T01:52:28.455Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:52:28.456Z [INFO]: ==========================================
+2026-12-07T01:52:28.456Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:52:28.456Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:52:28.456Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:52:28.469Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:52:28.476Z [INFO]: 📁 Collections: 8
+2026-12-07T01:53:07.928Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-07T01:53:12.933Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T01:53:12.935Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T01:53:12.935Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T01:53:13.355Z [INFO]: ==========================================
+2026-12-07T01:53:13.355Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T01:53:13.355Z [INFO]: ==========================================
+2026-12-07T01:53:13.356Z [INFO]: 🖥️ Host: localhost
+2026-12-07T01:53:13.356Z [INFO]: 📊 Database: homefixtures
+2026-12-07T01:53:13.356Z [INFO]: 🔢 Port: 27017
+2026-12-07T01:53:13.377Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T01:53:13.381Z [INFO]: 📁 Collections: 0
+2026-12-07T02:02:16.177Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T02:02:16.180Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T02:02:16.180Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T02:02:16.646Z [INFO]: ==========================================
+2026-12-07T02:02:16.646Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T02:02:16.647Z [INFO]: ==========================================
+2026-12-07T02:02:16.647Z [INFO]: 🖥️ Host: localhost
+2026-12-07T02:02:16.647Z [INFO]: 📊 Database: homefixtures
+2026-12-07T02:02:16.647Z [INFO]: 🔢 Port: 27017
+2026-12-07T02:02:16.662Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T02:02:16.671Z [INFO]: 📁 Collections: 8
+2026-12-07T02:02:28.136Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T02:02:28.139Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T02:02:28.139Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T02:02:28.595Z [INFO]: ==========================================
+2026-12-07T02:02:28.595Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T02:02:28.595Z [INFO]: ==========================================
+2026-12-07T02:02:28.596Z [INFO]: 🖥️ Host: localhost
+2026-12-07T02:02:28.596Z [INFO]: 📊 Database: homefixtures
+2026-12-07T02:02:28.596Z [INFO]: 🔢 Port: 27017
+2026-12-07T02:02:28.608Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T02:02:28.614Z [INFO]: 📁 Collections: 8
+2026-12-07T02:03:15.357Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T02:03:15.359Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T02:03:15.360Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T02:03:15.800Z [INFO]: ==========================================
+2026-12-07T02:03:15.800Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T02:03:15.800Z [INFO]: ==========================================
+2026-12-07T02:03:15.800Z [INFO]: 🖥️ Host: localhost
+2026-12-07T02:03:15.801Z [INFO]: 📊 Database: homefixtures
+2026-12-07T02:03:15.801Z [INFO]: 🔢 Port: 27017
+2026-12-07T02:03:15.813Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T02:03:15.818Z [INFO]: 📁 Collections: 8
+2026-12-07T02:03:25.190Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T02:03:25.192Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T02:03:25.193Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T02:03:25.642Z [INFO]: ==========================================
+2026-12-07T02:03:25.642Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T02:03:25.642Z [INFO]: ==========================================
+2026-12-07T02:03:25.642Z [INFO]: 🖥️ Host: localhost
+2026-12-07T02:03:25.643Z [INFO]: 📊 Database: homefixtures
+2026-12-07T02:03:25.643Z [INFO]: 🔢 Port: 27017
+2026-12-07T02:03:25.655Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T02:03:25.662Z [INFO]: 📁 Collections: 8
+2026-12-07T02:07:11.229Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T02:07:11.232Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T02:07:11.232Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T02:07:11.842Z [INFO]: ==========================================
+2026-12-07T02:07:11.842Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T02:07:11.842Z [INFO]: ==========================================
+2026-12-07T02:07:11.842Z [INFO]: 🖥️ Host: localhost
+2026-12-07T02:07:11.843Z [INFO]: 📊 Database: homefixtures
+2026-12-07T02:07:11.843Z [INFO]: 🔢 Port: 27017
+2026-12-07T02:07:11.856Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T02:07:11.862Z [INFO]: 📁 Collections: 8
+2026-12-07T02:07:20.277Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T02:07:20.280Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T02:07:20.280Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T02:07:20.750Z [INFO]: ==========================================
+2026-12-07T02:07:20.751Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T02:07:20.751Z [INFO]: ==========================================
+2026-12-07T02:07:20.751Z [INFO]: 🖥️ Host: localhost
+2026-12-07T02:07:20.751Z [INFO]: 📊 Database: homefixtures
+2026-12-07T02:07:20.751Z [INFO]: 🔢 Port: 27017
+2026-12-07T02:07:20.763Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T02:07:20.769Z [INFO]: 📁 Collections: 8
+2026-12-07T02:09:14.388Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T02:09:14.391Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T02:09:14.391Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T02:09:14.833Z [INFO]: ==========================================
+2026-12-07T02:09:14.834Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T02:09:14.834Z [INFO]: ==========================================
+2026-12-07T02:09:14.834Z [INFO]: 🖥️ Host: localhost
+2026-12-07T02:09:14.834Z [INFO]: 📊 Database: homefixtures
+2026-12-07T02:09:14.834Z [INFO]: 🔢 Port: 27017
+2026-12-07T02:09:14.846Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T02:09:14.853Z [INFO]: 📁 Collections: 8
+2026-12-07T02:09:23.912Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T02:09:23.915Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T02:09:23.915Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T02:09:24.424Z [INFO]: ==========================================
+2026-12-07T02:09:24.425Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T02:09:24.425Z [INFO]: ==========================================
+2026-12-07T02:09:24.425Z [INFO]: 🖥️ Host: localhost
+2026-12-07T02:09:24.425Z [INFO]: 📊 Database: homefixtures
+2026-12-07T02:09:24.425Z [INFO]: 🔢 Port: 27017
+2026-12-07T02:09:24.438Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T02:09:24.445Z [INFO]: 📁 Collections: 8
+2026-12-07T03:20:06.595Z [WARN]: 🟠 MongoDB disconnected.
+2026-12-07T03:20:16.600Z [INFO]: 🟢 MongoDB connection established.
+2026-12-07T03:20:16.600Z [INFO]: 🟢 MongoDB reconnected.
+2026-12-07T03:45:32.062Z [WARN]: 🟠 MongoDB disconnected.
+2026-12-07T03:46:02.091Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:02.138Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:05.794Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:05.811Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:05.812Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:05.844Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:17.101Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:17.148Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:20.807Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:20.823Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:20.825Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:20.854Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:46:25.031Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:46:25.034Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:46:25.034Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:46:56.459Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:46:56.462Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:46:56.462Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:47:11.483Z [ERROR]: ==========================================
+2026-12-07T03:47:11.484Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:47:11.484Z [ERROR]: ==========================================
+2026-12-07T03:47:11.484Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:47:11.484Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:47:11.485Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:47:16.495Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:47:16.496Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:47:16.496Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:47:16.496Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:47:31.505Z [ERROR]: ==========================================
+2026-12-07T03:47:31.506Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:47:31.507Z [ERROR]: ==========================================
+2026-12-07T03:47:31.507Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:47:31.508Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:47:31.509Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:47:36.512Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:47:36.512Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:47:36.513Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:47:36.514Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:47:43.965Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:43.967Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:43.968Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:51.524Z [ERROR]: ==========================================
+2026-12-07T03:47:51.525Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:47:51.525Z [ERROR]: ==========================================
+2026-12-07T03:47:51.526Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:47:51.526Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:47:51.527Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:47:53.990Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:53.993Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:53.994Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:54.790Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:54.793Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:54.795Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:55.939Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:55.940Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:56.493Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:56.495Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:56.498Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:47:56.535Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:47:56.536Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:47:56.536Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:47:56.536Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:48:06.514Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:06.517Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:06.521Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:06.521Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:06.522Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:06.528Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:11.544Z [ERROR]: ==========================================
+2026-12-07T03:48:11.544Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:48:11.544Z [ERROR]: ==========================================
+2026-12-07T03:48:11.544Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:48:11.544Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:48:11.544Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:48:16.557Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:48:16.558Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:48:16.558Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:48:16.558Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:48:16.562Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:16.562Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:16.564Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:26.502Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:26.504Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:26.505Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:48:31.560Z [ERROR]: ==========================================
+2026-12-07T03:48:31.560Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:48:31.560Z [ERROR]: ==========================================
+2026-12-07T03:48:31.561Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:48:31.561Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:48:31.561Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:48:36.561Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:48:36.562Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:48:36.562Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:48:36.563Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:48:51.579Z [ERROR]: ==========================================
+2026-12-07T03:48:51.579Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:48:51.580Z [ERROR]: ==========================================
+2026-12-07T03:48:51.580Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:48:51.580Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:48:51.580Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:48:56.581Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:48:56.582Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:48:56.582Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:48:56.583Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:49:11.597Z [ERROR]: ==========================================
+2026-12-07T03:49:11.597Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:49:11.597Z [ERROR]: ==========================================
+2026-12-07T03:49:11.597Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:49:11.598Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:49:11.598Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:49:16.613Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:49:16.614Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:49:16.614Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:49:16.615Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:49:31.625Z [ERROR]: ==========================================
+2026-12-07T03:49:31.626Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:49:31.627Z [ERROR]: ==========================================
+2026-12-07T03:49:31.627Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:49:31.627Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:49:31.627Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:49:36.630Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:49:36.631Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:49:36.631Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:49:36.631Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:49:51.645Z [ERROR]: ==========================================
+2026-12-07T03:49:51.645Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:49:51.646Z [ERROR]: ==========================================
+2026-12-07T03:49:51.646Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:49:51.647Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:49:51.647Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:49:56.657Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:49:56.657Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:49:56.658Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:49:56.658Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:50:11.663Z [ERROR]: ==========================================
+2026-12-07T03:50:11.664Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:50:11.664Z [ERROR]: ==========================================
+2026-12-07T03:50:11.664Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:50:11.664Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:50:11.664Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:50:16.677Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:50:16.677Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:50:16.677Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:50:16.677Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:50:31.690Z [ERROR]: ==========================================
+2026-12-07T03:50:31.691Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:50:31.691Z [ERROR]: ==========================================
+2026-12-07T03:50:31.691Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:50:31.692Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:50:31.692Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:50:36.695Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:50:36.696Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:50:36.696Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:50:36.696Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:50:51.713Z [ERROR]: ==========================================
+2026-12-07T03:50:51.713Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:50:51.714Z [ERROR]: ==========================================
+2026-12-07T03:50:51.714Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:50:51.714Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:50:51.715Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:50:56.730Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:50:56.731Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:50:56.731Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:50:56.731Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:51:11.736Z [ERROR]: ==========================================
+2026-12-07T03:51:11.736Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:51:11.737Z [ERROR]: ==========================================
+2026-12-07T03:51:11.737Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:51:11.737Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:51:11.737Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:51:16.746Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:51:16.747Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:51:16.748Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:51:16.748Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:51:31.758Z [ERROR]: ==========================================
+2026-12-07T03:51:31.758Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:51:31.759Z [ERROR]: ==========================================
+2026-12-07T03:51:31.759Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:51:31.759Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:51:31.760Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:51:36.765Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:51:36.765Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:51:36.766Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:51:36.766Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:51:51.771Z [ERROR]: ==========================================
+2026-12-07T03:51:51.771Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:51:51.771Z [ERROR]: ==========================================
+2026-12-07T03:51:51.771Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:51:51.772Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:51:51.772Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:51:56.777Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:51:56.778Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:51:56.779Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:51:56.779Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:52:11.792Z [ERROR]: ==========================================
+2026-12-07T03:52:11.792Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:52:11.793Z [ERROR]: ==========================================
+2026-12-07T03:52:11.793Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:52:11.793Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:52:11.793Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:52:16.803Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:52:16.803Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:52:16.804Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:52:16.804Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:52:23.822Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:52:31.813Z [ERROR]: ==========================================
+2026-12-07T03:52:31.813Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:52:31.814Z [ERROR]: ==========================================
+2026-12-07T03:52:31.814Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:52:31.814Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:52:31.815Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:52:33.834Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:52:33.842Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:52:36.817Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:52:36.818Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:52:36.819Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:52:36.819Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:52:43.840Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:52:43.857Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:52:49.508Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:52:49.509Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:52:51.833Z [ERROR]: ==========================================
+2026-12-07T03:52:51.835Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:52:51.836Z [ERROR]: ==========================================
+2026-12-07T03:52:51.836Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:52:51.837Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:52:51.837Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:52:56.853Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:52:56.854Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:52:56.854Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:52:56.854Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:52:59.507Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:52:59.510Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:09.515Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:09.516Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:09.548Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:09.549Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:11.864Z [ERROR]: ==========================================
+2026-12-07T03:53:11.865Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:53:11.865Z [ERROR]: ==========================================
+2026-12-07T03:53:11.865Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:53:11.866Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:53:11.867Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:53:16.879Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:53:16.879Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:53:16.879Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:53:16.879Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:53:19.527Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:19.528Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:19.529Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:19.542Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:25.498Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:25.514Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:25.515Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:27.490Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:27.491Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:29.505Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:29.507Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:29.509Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:31.886Z [ERROR]: ==========================================
+2026-12-07T03:53:31.886Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:53:31.887Z [ERROR]: ==========================================
+2026-12-07T03:53:31.887Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:53:31.887Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:53:31.888Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:53:36.890Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:53:36.891Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:53:36.891Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:53:36.891Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:53:39.517Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:39.519Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:39.520Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:39.523Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:39.524Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:39.525Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:49.537Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:49.539Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:49.540Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:49.541Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:49.541Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:49.542Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:51.896Z [ERROR]: ==========================================
+2026-12-07T03:53:51.897Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:53:51.897Z [ERROR]: ==========================================
+2026-12-07T03:53:51.898Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:53:51.898Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:53:51.898Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:53:56.913Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:53:56.914Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:53:56.914Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:53:56.915Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:53:59.550Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:59.553Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:53:59.555Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:11.917Z [ERROR]: ==========================================
+2026-12-07T03:54:11.918Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:54:11.919Z [ERROR]: ==========================================
+2026-12-07T03:54:11.919Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:54:11.919Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:54:11.920Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:54:12.357Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:12.359Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:12.360Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:16.921Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:54:16.922Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:54:16.922Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:54:16.923Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:54:22.373Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:22.377Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:22.378Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:22.379Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:22.380Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:22.381Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:31.942Z [ERROR]: ==========================================
+2026-12-07T03:54:31.942Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:54:31.943Z [ERROR]: ==========================================
+2026-12-07T03:54:31.943Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:54:31.943Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:54:31.944Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:54:32.387Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:32.390Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:32.393Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:32.449Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:32.450Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:34.710Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:34.712Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:34.714Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:34.725Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:35.161Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:35.163Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:35.164Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:35.165Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:35.174Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:36.951Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:54:36.952Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:54:36.952Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:54:36.952Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:54:42.936Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:43.560Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:43.564Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:43.566Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:43.570Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:43.575Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:51.968Z [ERROR]: ==========================================
+2026-12-07T03:54:51.968Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:54:51.968Z [ERROR]: ==========================================
+2026-12-07T03:54:51.968Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:54:51.969Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:54:51.969Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:54:53.570Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:53.574Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:53.576Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:53.583Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:53.585Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:53.588Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:54:56.973Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:54:56.974Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:54:56.974Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:54:56.974Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:55:03.581Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:03.582Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:03.587Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:03.590Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:03.593Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:11.988Z [ERROR]: ==========================================
+2026-12-07T03:55:11.988Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:55:11.988Z [ERROR]: ==========================================
+2026-12-07T03:55:11.989Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:55:11.989Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:55:11.989Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:55:13.589Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:13.590Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:13.591Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:13.605Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:13.605Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:13.840Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:13.841Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:13.841Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:13.844Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:16.999Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:55:17.000Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:55:17.000Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:55:17.001Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:55:21.605Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:55:21.608Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:55:21.608Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:55:36.630Z [ERROR]: ==========================================
+2026-12-07T03:55:36.631Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:55:36.631Z [ERROR]: ==========================================
+2026-12-07T03:55:36.631Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:55:36.632Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:55:36.632Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:55:41.637Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:55:41.637Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:55:41.637Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:55:41.638Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:55:49.937Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:49.941Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:49.942Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:49.943Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:49.944Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:49.945Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:55:56.631Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-07T03:56:05.326Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:56:05.328Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:56:05.329Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:56:20.354Z [ERROR]: ==========================================
+2026-12-07T03:56:20.355Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:56:20.356Z [ERROR]: ==========================================
+2026-12-07T03:56:20.356Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:56:20.356Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:56:20.357Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:56:24.852Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-07T03:56:31.718Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:56:31.721Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:56:31.721Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:56:46.753Z [ERROR]: ==========================================
+2026-12-07T03:56:46.753Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:56:46.754Z [ERROR]: ==========================================
+2026-12-07T03:56:46.754Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:56:46.754Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:56:46.754Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:56:49.257Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:56:49.260Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:56:49.260Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:57:04.297Z [ERROR]: ==========================================
+2026-12-07T03:57:04.298Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:57:04.299Z [ERROR]: ==========================================
+2026-12-07T03:57:04.300Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:57:04.300Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:57:04.301Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:57:09.318Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:57:09.318Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:57:09.318Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:57:09.319Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:57:15.694Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:15.700Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:15.703Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:15.705Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:15.705Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:15.714Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:24.326Z [ERROR]: ==========================================
+2026-12-07T03:57:24.328Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:57:24.328Z [ERROR]: ==========================================
+2026-12-07T03:57:24.329Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:57:24.329Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:57:24.330Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:57:25.711Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:25.715Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:25.717Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:25.723Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:25.744Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:29.342Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:57:29.343Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:57:29.344Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:57:29.344Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:57:35.736Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:35.738Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:35.739Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:35.740Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:35.740Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:35.750Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:44.364Z [ERROR]: ==========================================
+2026-12-07T03:57:44.365Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:57:44.365Z [ERROR]: ==========================================
+2026-12-07T03:57:44.365Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:57:44.365Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:57:44.365Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:57:45.679Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:45.744Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:45.751Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:45.766Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:45.879Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:45.946Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:45.947Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:45.947Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:45.948Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:57:49.393Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:57:49.394Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:57:49.394Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:57:49.395Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:58:04.409Z [ERROR]: ==========================================
+2026-12-07T03:58:04.409Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:58:04.409Z [ERROR]: ==========================================
+2026-12-07T03:58:04.410Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:58:04.410Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:58:04.410Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:58:09.415Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:58:09.416Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:58:09.416Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:58:09.416Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:58:24.430Z [ERROR]: ==========================================
+2026-12-07T03:58:24.430Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:58:24.431Z [ERROR]: ==========================================
+2026-12-07T03:58:24.431Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:58:24.432Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:58:24.432Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:58:29.436Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:58:29.436Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:58:29.437Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:58:29.438Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:58:44.452Z [ERROR]: ==========================================
+2026-12-07T03:58:44.453Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:58:44.454Z [ERROR]: ==========================================
+2026-12-07T03:58:44.454Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:58:44.455Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:58:44.455Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:58:49.471Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:58:49.472Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:58:49.472Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:58:49.473Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:59:04.105Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:59:04.108Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:59:04.108Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:59:19.138Z [ERROR]: ==========================================
+2026-12-07T03:59:19.139Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:59:19.139Z [ERROR]: ==========================================
+2026-12-07T03:59:19.140Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:59:19.140Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:59:19.140Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T03:59:24.142Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T03:59:24.142Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:59:24.143Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:59:24.143Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:59:31.832Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:59:31.839Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:59:31.841Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:59:31.843Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:59:31.843Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:59:31.845Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T03:59:33.741Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-07T03:59:40.643Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T03:59:40.646Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T03:59:40.646Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T03:59:55.667Z [ERROR]: ==========================================
+2026-12-07T03:59:55.668Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T03:59:55.668Z [ERROR]: ==========================================
+2026-12-07T03:59:55.669Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T03:59:55.669Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T03:59:55.669Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:00:00.671Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:00:00.671Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:00:00.671Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:00:00.672Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:00:07.319Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:07.326Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:07.329Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:07.332Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:07.339Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:07.339Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:15.691Z [ERROR]: ==========================================
+2026-12-07T04:00:15.692Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:00:15.693Z [ERROR]: ==========================================
+2026-12-07T04:00:15.693Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:00:15.694Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:00:15.694Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:00:17.336Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:17.341Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:17.375Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:17.378Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:17.383Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:20.709Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:00:20.709Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:00:20.709Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:00:20.709Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:00:27.360Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:27.361Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:27.396Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:27.397Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:27.399Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:27.399Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:35.721Z [ERROR]: ==========================================
+2026-12-07T04:00:35.721Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:00:35.721Z [ERROR]: ==========================================
+2026-12-07T04:00:35.722Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:00:35.722Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:00:35.722Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:00:37.372Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:37.373Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:37.373Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:37.406Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:37.489Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:37.552Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:37.553Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:37.554Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:37.555Z [ERROR]: [auth] loadActor failed Operation `admins.findOne()` buffering timed out after 10000ms
+2026-12-07T04:00:40.732Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:00:40.732Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:00:40.732Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:00:40.733Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:00:55.739Z [ERROR]: ==========================================
+2026-12-07T04:00:55.756Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:00:55.759Z [ERROR]: ==========================================
+2026-12-07T04:00:55.778Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:00:55.824Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:00:55.837Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:01:00.854Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:01:00.855Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:01:00.855Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:01:00.855Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:01:15.869Z [ERROR]: ==========================================
+2026-12-07T04:01:15.870Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:01:15.870Z [ERROR]: ==========================================
+2026-12-07T04:01:15.871Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:01:15.871Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:01:15.872Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:01:20.886Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:01:20.887Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:01:20.887Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:01:20.887Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:01:35.899Z [ERROR]: ==========================================
+2026-12-07T04:01:35.900Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:01:35.900Z [ERROR]: ==========================================
+2026-12-07T04:01:35.901Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:01:35.901Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:01:35.901Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:01:40.904Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:01:40.905Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:01:40.905Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:01:40.905Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:01:55.911Z [ERROR]: ==========================================
+2026-12-07T04:01:55.913Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:01:55.914Z [ERROR]: ==========================================
+2026-12-07T04:01:55.914Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:01:55.915Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:01:55.915Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:02:00.920Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:02:00.920Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:02:00.921Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:02:00.921Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:02:15.927Z [ERROR]: ==========================================
+2026-12-07T04:02:15.928Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:02:15.929Z [ERROR]: ==========================================
+2026-12-07T04:02:15.929Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:02:15.929Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:02:15.929Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:02:20.932Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:02:20.933Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:02:20.934Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:02:20.934Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:02:35.948Z [ERROR]: ==========================================
+2026-12-07T04:02:35.949Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:02:35.949Z [ERROR]: ==========================================
+2026-12-07T04:02:35.949Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:02:35.949Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:02:35.949Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:02:40.952Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:02:40.953Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:02:40.954Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:02:40.954Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:02:55.967Z [ERROR]: ==========================================
+2026-12-07T04:02:55.969Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:02:55.969Z [ERROR]: ==========================================
+2026-12-07T04:02:55.970Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:02:55.971Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:02:55.971Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:03:00.987Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:03:00.988Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:03:00.988Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:03:00.988Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:03:16.003Z [ERROR]: ==========================================
+2026-12-07T04:03:16.003Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:03:16.004Z [ERROR]: ==========================================
+2026-12-07T04:03:16.004Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:03:16.004Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:03:16.004Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:03:21.015Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:03:21.016Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:03:21.016Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:03:21.017Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:03:36.023Z [ERROR]: ==========================================
+2026-12-07T04:03:36.023Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:03:36.024Z [ERROR]: ==========================================
+2026-12-07T04:03:36.024Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:03:36.024Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:03:36.025Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:03:41.027Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:03:41.028Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:03:41.028Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:03:41.028Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:03:56.061Z [ERROR]: ==========================================
+2026-12-07T04:03:56.061Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:03:56.061Z [ERROR]: ==========================================
+2026-12-07T04:03:56.061Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:03:56.061Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:03:56.062Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:04:01.064Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:04:01.065Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:04:01.066Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:04:01.066Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:04:16.084Z [ERROR]: ==========================================
+2026-12-07T04:04:16.084Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:04:16.084Z [ERROR]: ==========================================
+2026-12-07T04:04:16.085Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:04:16.085Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:04:16.085Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:04:21.089Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:04:21.090Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:04:21.091Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:04:21.091Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:04:36.104Z [ERROR]: ==========================================
+2026-12-07T04:04:36.104Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:04:36.104Z [ERROR]: ==========================================
+2026-12-07T04:04:36.105Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:04:36.105Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:04:36.105Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:04:41.106Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:04:41.107Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:04:41.107Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:04:41.107Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:04:56.108Z [ERROR]: ==========================================
+2026-12-07T04:04:56.109Z [ERROR]: ❌ Database connection failed: connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:04:56.109Z [ERROR]: ==========================================
+2026-12-07T04:04:56.110Z [ERROR]: ⏱️ MongoDB connection timeout.
+2026-12-07T04:04:56.110Z [ERROR]: 💡 Check MongoDB Atlas Network Access and cluster status.
+2026-12-07T04:04:56.110Z [INFO]: 🔄 Retrying MongoDB connection in 5 seconds...
+2026-12-07T04:05:01.116Z [INFO]: 🔄 Retrying MongoDB connection...
+2026-12-07T04:05:01.117Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:05:01.117Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:05:01.117Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:05:12.315Z [INFO]: ==========================================
+2026-12-07T04:05:12.316Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T04:05:12.316Z [INFO]: ==========================================
+2026-12-07T04:05:12.316Z [INFO]: 🖥️ Host: localhost
+2026-12-07T04:05:12.316Z [INFO]: 📊 Database: homefixtures
+2026-12-07T04:05:12.316Z [INFO]: 🔢 Port: 27017
+2026-12-07T04:05:12.331Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T04:05:12.337Z [INFO]: 📁 Collections: 8
+2026-12-07T04:08:33.026Z [WARN]: 🟠 MongoDB disconnected.
+2026-12-07T04:08:48.042Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:08:48.043Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:08:48.045Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:03.062Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:03.062Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:03.063Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:03.064Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:03.065Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:03.066Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:18.075Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:18.076Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:18.076Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:18.077Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:18.078Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:18.079Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:33.089Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:33.090Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:33.091Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:33.092Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:33.092Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:33.093Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:48.101Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:48.102Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:48.103Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:48.104Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:48.104Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:09:48.105Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:03.120Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:03.121Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:03.122Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:03.123Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:03.124Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:03.125Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:18.139Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:18.140Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:18.141Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:18.142Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:18.143Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:18.144Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:33.157Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:33.158Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:33.159Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:33.160Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:33.161Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:33.162Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:48.163Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:48.164Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:48.166Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:48.167Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:48.169Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:10:48.170Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:03.172Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:03.173Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:03.174Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:03.175Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:03.177Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:03.178Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:18.191Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:18.192Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:18.193Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:18.194Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:18.195Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:18.196Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:33.211Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:33.213Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:33.214Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:33.215Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:33.216Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:33.217Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:48.218Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:48.220Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:48.221Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:48.221Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:48.222Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:11:48.223Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:03.235Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:03.237Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:03.237Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:03.238Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:03.239Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:03.240Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:18.244Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:18.245Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:18.245Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:18.246Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:18.246Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:18.247Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.566Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.568Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.570Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.572Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.574Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.576Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.578Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.579Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.581Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.583Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.585Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.587Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.589Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.591Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.593Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.594Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.596Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.599Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.600Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.602Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.604Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.606Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.608Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.609Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.611Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.612Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.614Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.615Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.616Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.617Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.618Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.619Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.620Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.621Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.622Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.623Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.623Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.624Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.624Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.625Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.625Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.626Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.626Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.627Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.627Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.628Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.628Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.629Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.629Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.630Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.630Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.631Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.631Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.632Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.632Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.633Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.633Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.633Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.634Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.634Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.635Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.635Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.636Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.636Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.645Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.646Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.646Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.647Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.647Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.648Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.648Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.649Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.649Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.650Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.650Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.651Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.661Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.662Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.662Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.663Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.663Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.664Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.664Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.665Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.665Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.665Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.666Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.666Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.677Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.678Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.678Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.679Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.679Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.680Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.680Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.681Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.681Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.694Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.694Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.695Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.695Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.696Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.696Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.697Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.697Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.697Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.698Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.699Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.699Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.700Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.700Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.710Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.712Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.713Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.715Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.716Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.717Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.721Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.722Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.724Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.725Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.727Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:12:26.729Z [ERROR]: [auth] loadActor failed connect ECONNREFUSED ::1:27017, connect ECONNREFUSED 127.0.0.1:27017
+2026-12-07T04:36:40.058Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:36:40.061Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:36:40.061Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:36:41.367Z [INFO]: ==========================================
+2026-12-07T04:36:41.368Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T04:36:41.368Z [INFO]: ==========================================
+2026-12-07T04:36:41.368Z [INFO]: 🖥️ Host: localhost
+2026-12-07T04:36:41.368Z [INFO]: 📊 Database: homefixtures
+2026-12-07T04:36:41.369Z [INFO]: 🔢 Port: 27017
+2026-12-07T04:36:41.395Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T04:36:41.404Z [INFO]: 📁 Collections: 8
+2026-12-07T04:39:30.119Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:39:30.122Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:39:30.122Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:39:31.549Z [INFO]: ==========================================
+2026-12-07T04:39:31.549Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T04:39:31.550Z [INFO]: ==========================================
+2026-12-07T04:39:31.550Z [INFO]: 🖥️ Host: localhost
+2026-12-07T04:39:31.550Z [INFO]: 📊 Database: homefixtures
+2026-12-07T04:39:31.550Z [INFO]: 🔢 Port: 27017
+2026-12-07T04:39:31.564Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T04:39:31.574Z [INFO]: 📁 Collections: 8
+2026-12-07T04:39:42.868Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-07T04:39:50.034Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:39:50.037Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:39:50.038Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:39:50.693Z [INFO]: ==========================================
+2026-12-07T04:39:50.694Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T04:39:50.694Z [INFO]: ==========================================
+2026-12-07T04:39:50.694Z [INFO]: 🖥️ Host: localhost
+2026-12-07T04:39:50.695Z [INFO]: 📊 Database: homefixtures
+2026-12-07T04:39:50.695Z [INFO]: 🔢 Port: 27017
+2026-12-07T04:39:50.712Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T04:39:50.723Z [INFO]: 📁 Collections: 8
+2026-12-07T04:40:54.758Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-07T04:41:00.456Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-07T04:41:00.458Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-07T04:41:00.459Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-07T04:41:00.886Z [INFO]: ==========================================
+2026-12-07T04:41:00.887Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-07T04:41:00.887Z [INFO]: ==========================================
+2026-12-07T04:41:00.887Z [INFO]: 🖥️ Host: localhost
+2026-12-07T04:41:00.887Z [INFO]: 📊 Database: homefixtures
+2026-12-07T04:41:00.887Z [INFO]: 🔢 Port: 27017
+2026-12-07T04:41:00.900Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-07T04:41:00.907Z [INFO]: 📁 Collections: 8
+2026-12-08T00:21:36.600Z [WARN]: 🟠 MongoDB disconnected.
+2026-12-08T00:21:46.666Z [INFO]: 🟢 MongoDB connection established.
+2026-12-08T00:21:46.666Z [INFO]: 🟢 MongoDB reconnected.
+2026-12-08T01:10:31.250Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-08T01:10:45.147Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T01:10:45.150Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T01:10:45.150Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T01:10:46.427Z [INFO]: ==========================================
+2026-12-08T01:10:46.428Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T01:10:46.428Z [INFO]: ==========================================
+2026-12-08T01:10:46.428Z [INFO]: 🖥️ Host: localhost
+2026-12-08T01:10:46.428Z [INFO]: 📊 Database: homefixtures
+2026-12-08T01:10:46.428Z [INFO]: 🔢 Port: 27017
+2026-12-08T01:10:46.441Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T01:10:46.448Z [INFO]: 📁 Collections: 8
+2026-12-08T01:16:39.808Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T01:16:39.811Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T01:16:39.812Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T01:16:40.327Z [INFO]: ==========================================
+2026-12-08T01:16:40.327Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T01:16:40.328Z [INFO]: ==========================================
+2026-12-08T01:16:40.328Z [INFO]: 🖥️ Host: localhost
+2026-12-08T01:16:40.328Z [INFO]: 📊 Database: homefixtures
+2026-12-08T01:16:40.328Z [INFO]: 🔢 Port: 27017
+2026-12-08T01:16:40.342Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T01:16:40.349Z [INFO]: 📁 Collections: 8
+2026-12-08T01:17:56.929Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T01:17:56.932Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T01:17:56.932Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T01:17:57.386Z [INFO]: ==========================================
+2026-12-08T01:17:57.386Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T01:17:57.386Z [INFO]: ==========================================
+2026-12-08T01:17:57.386Z [INFO]: 🖥️ Host: localhost
+2026-12-08T01:17:57.386Z [INFO]: 📊 Database: homefixtures
+2026-12-08T01:17:57.387Z [INFO]: 🔢 Port: 27017
+2026-12-08T01:17:57.401Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T01:17:57.436Z [INFO]: 📁 Collections: 8
+2026-12-08T01:18:33.712Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-08T01:18:46.586Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T01:18:46.589Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T01:18:46.589Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T01:18:47.061Z [INFO]: ==========================================
+2026-12-08T01:18:47.061Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T01:18:47.061Z [INFO]: ==========================================
+2026-12-08T01:18:47.062Z [INFO]: 🖥️ Host: localhost
+2026-12-08T01:18:47.062Z [INFO]: 📊 Database: homefixtures
+2026-12-08T01:18:47.062Z [INFO]: 🔢 Port: 27017
+2026-12-08T01:18:47.075Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T01:18:47.083Z [INFO]: 📁 Collections: 8
+2026-12-08T01:56:47.849Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-08T01:56:47.859Z [WARN]: 🟠 MongoDB disconnected.
+2026-12-08T01:59:47.421Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T01:59:47.424Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T01:59:47.424Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T01:59:47.994Z [INFO]: ==========================================
+2026-12-08T01:59:47.994Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T01:59:47.994Z [INFO]: ==========================================
+2026-12-08T01:59:47.995Z [INFO]: 🖥️ Host: localhost
+2026-12-08T01:59:47.995Z [INFO]: 📊 Database: homefixtures
+2026-12-08T01:59:47.995Z [INFO]: 🔢 Port: 27017
+2026-12-08T01:59:48.008Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T01:59:48.028Z [INFO]: 📁 Collections: 8
+2026-12-08T02:34:08.574Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T02:34:08.577Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T02:34:08.577Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T02:34:09.121Z [INFO]: ==========================================
+2026-12-08T02:34:09.122Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T02:34:09.122Z [INFO]: ==========================================
+2026-12-08T02:34:09.122Z [INFO]: 🖥️ Host: localhost
+2026-12-08T02:34:09.122Z [INFO]: 📊 Database: homefixtures
+2026-12-08T02:34:09.123Z [INFO]: 🔢 Port: 27017
+2026-12-08T02:34:09.134Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T02:34:09.141Z [INFO]: 📁 Collections: 8
+2026-12-08T03:31:58.549Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T03:31:58.552Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T03:31:58.552Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T03:31:59.430Z [INFO]: ==========================================
+2026-12-08T03:31:59.430Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T03:31:59.430Z [INFO]: ==========================================
+2026-12-08T03:31:59.430Z [INFO]: 🖥️ Host: localhost
+2026-12-08T03:31:59.431Z [INFO]: 📊 Database: homefixtures
+2026-12-08T03:31:59.431Z [INFO]: 🔢 Port: 27017
+2026-12-08T03:31:59.444Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T03:31:59.451Z [INFO]: 📁 Collections: 8
+2026-12-08T03:36:14.458Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T03:36:14.460Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T03:36:14.461Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T03:36:14.977Z [INFO]: ==========================================
+2026-12-08T03:36:14.977Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T03:36:14.977Z [INFO]: ==========================================
+2026-12-08T03:36:14.977Z [INFO]: 🖥️ Host: localhost
+2026-12-08T03:36:14.977Z [INFO]: 📊 Database: homefixtures
+2026-12-08T03:36:14.978Z [INFO]: 🔢 Port: 27017
+2026-12-08T03:36:14.989Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T03:36:14.996Z [INFO]: 📁 Collections: 8
+2026-12-08T04:02:34.322Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T04:02:34.324Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T04:02:34.324Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T04:02:34.766Z [INFO]: ==========================================
+2026-12-08T04:02:34.766Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T04:02:34.766Z [INFO]: ==========================================
+2026-12-08T04:02:34.766Z [INFO]: 🖥️ Host: localhost
+2026-12-08T04:02:34.767Z [INFO]: 📊 Database: homefixtures
+2026-12-08T04:02:34.767Z [INFO]: 🔢 Port: 27017
+2026-12-08T04:02:34.779Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T04:02:34.788Z [INFO]: 📁 Collections: 8
+2026-12-08T04:05:48.018Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T04:05:48.021Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T04:05:48.021Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T04:05:48.479Z [INFO]: ==========================================
+2026-12-08T04:05:48.479Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T04:05:48.480Z [INFO]: ==========================================
+2026-12-08T04:05:48.480Z [INFO]: 🖥️ Host: localhost
+2026-12-08T04:05:48.480Z [INFO]: 📊 Database: homefixtures
+2026-12-08T04:05:48.480Z [INFO]: 🔢 Port: 27017
+2026-12-08T04:05:48.493Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T04:05:48.499Z [INFO]: 📁 Collections: 8
+2026-12-08T04:10:38.989Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T04:10:38.991Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T04:10:38.991Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T04:10:39.510Z [INFO]: ==========================================
+2026-12-08T04:10:39.511Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T04:10:39.511Z [INFO]: ==========================================
+2026-12-08T04:10:39.511Z [INFO]: 🖥️ Host: localhost
+2026-12-08T04:10:39.511Z [INFO]: 📊 Database: homefixtures
+2026-12-08T04:10:39.511Z [INFO]: 🔢 Port: 27017
+2026-12-08T04:10:39.525Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T04:10:39.531Z [INFO]: 📁 Collections: 8
+2026-12-08T04:12:38.744Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T04:12:38.746Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T04:12:38.747Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T04:12:39.242Z [INFO]: ==========================================
+2026-12-08T04:12:39.242Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T04:12:39.242Z [INFO]: ==========================================
+2026-12-08T04:12:39.242Z [INFO]: 🖥️ Host: localhost
+2026-12-08T04:12:39.243Z [INFO]: 📊 Database: homefixtures
+2026-12-08T04:12:39.243Z [INFO]: 🔢 Port: 27017
+2026-12-08T04:12:39.261Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T04:12:39.272Z [INFO]: 📁 Collections: 8
+2026-12-08T04:12:51.058Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T04:12:51.061Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T04:12:51.061Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T04:12:51.588Z [INFO]: ==========================================
+2026-12-08T04:12:51.589Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T04:12:51.589Z [INFO]: ==========================================
+2026-12-08T04:12:51.589Z [INFO]: 🖥️ Host: localhost
+2026-12-08T04:12:51.589Z [INFO]: 📊 Database: homefixtures
+2026-12-08T04:12:51.589Z [INFO]: 🔢 Port: 27017
+2026-12-08T04:12:51.604Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T04:12:51.612Z [INFO]: 📁 Collections: 8
+2026-12-08T20:46:59.580Z [WARN]: 🟠 MongoDB disconnected.
+2026-12-08T20:47:09.614Z [INFO]: 🟢 MongoDB connection established.
+2026-12-08T20:47:09.619Z [INFO]: 🟢 MongoDB reconnected.
+2026-12-08T21:36:05.548Z [WARN]: 🟠 MongoDB disconnected.
+2026-12-08T21:36:15.976Z [INFO]: 🟢 MongoDB connection established.
+2026-12-08T21:36:15.976Z [INFO]: 🟢 MongoDB reconnected.
+2026-12-08T21:36:36.673Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T21:36:36.675Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T21:36:36.676Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T21:36:38.151Z [INFO]: ==========================================
+2026-12-08T21:36:38.151Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T21:36:38.151Z [INFO]: ==========================================
+2026-12-08T21:36:38.152Z [INFO]: 🖥️ Host: localhost
+2026-12-08T21:36:38.152Z [INFO]: 📊 Database: homefixtures
+2026-12-08T21:36:38.152Z [INFO]: 🔢 Port: 27017
+2026-12-08T21:36:38.167Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T21:36:38.176Z [INFO]: 📁 Collections: 8
+2026-12-08T21:37:24.849Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T21:37:24.852Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T21:37:24.852Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T21:37:25.318Z [INFO]: ==========================================
+2026-12-08T21:37:25.318Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T21:37:25.318Z [INFO]: ==========================================
+2026-12-08T21:37:25.318Z [INFO]: 🖥️ Host: localhost
+2026-12-08T21:37:25.319Z [INFO]: 📊 Database: homefixtures
+2026-12-08T21:37:25.319Z [INFO]: 🔢 Port: 27017
+2026-12-08T21:37:25.331Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T21:37:25.339Z [INFO]: 📁 Collections: 8
+2026-12-08T21:41:32.849Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T21:41:32.852Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T21:41:32.852Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T21:41:33.364Z [INFO]: ==========================================
+2026-12-08T21:41:33.364Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T21:41:33.364Z [INFO]: ==========================================
+2026-12-08T21:41:33.364Z [INFO]: 🖥️ Host: localhost
+2026-12-08T21:41:33.364Z [INFO]: 📊 Database: homefixtures
+2026-12-08T21:41:33.365Z [INFO]: 🔢 Port: 27017
+2026-12-08T21:41:33.378Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T21:41:33.386Z [INFO]: 📁 Collections: 8
+2026-12-08T21:41:37.307Z [INFO]: [admin.updateProfile] incoming
+2026-12-08T21:44:38.263Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T21:44:38.266Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T21:44:38.267Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T21:44:38.732Z [INFO]: ==========================================
+2026-12-08T21:44:38.733Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T21:44:38.733Z [INFO]: ==========================================
+2026-12-08T21:44:38.733Z [INFO]: 🖥️ Host: localhost
+2026-12-08T21:44:38.734Z [INFO]: 📊 Database: homefixtures
+2026-12-08T21:44:38.735Z [INFO]: 🔢 Port: 27017
+2026-12-08T21:44:38.747Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T21:44:38.753Z [INFO]: 📁 Collections: 8
+2026-12-08T21:51:34.965Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T21:51:34.970Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T21:51:34.970Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T21:51:37.428Z [INFO]: ==========================================
+2026-12-08T21:51:37.429Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T21:51:37.429Z [INFO]: ==========================================
+2026-12-08T21:51:37.429Z [INFO]: 🖥️ Host: localhost
+2026-12-08T21:51:37.430Z [INFO]: 📊 Database: homefixtures
+2026-12-08T21:51:37.430Z [INFO]: 🔢 Port: 27017
+2026-12-08T21:51:37.454Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T21:51:37.464Z [INFO]: 📁 Collections: 8
+2026-12-08T22:00:01.916Z [INFO]: [admin.updateProfile] incoming
+2026-12-08T22:07:46.136Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T22:07:46.138Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T22:07:46.138Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T22:07:46.636Z [INFO]: ==========================================
+2026-12-08T22:07:46.637Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T22:07:46.637Z [INFO]: ==========================================
+2026-12-08T22:07:46.637Z [INFO]: 🖥️ Host: localhost
+2026-12-08T22:07:46.637Z [INFO]: 📊 Database: homefixtures
+2026-12-08T22:07:46.637Z [INFO]: 🔢 Port: 27017
+2026-12-08T22:07:46.650Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T22:07:46.657Z [INFO]: 📁 Collections: 8
+2026-12-08T22:27:55.658Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T22:27:55.660Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T22:27:55.661Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T22:27:56.120Z [INFO]: ==========================================
+2026-12-08T22:27:56.120Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T22:27:56.120Z [INFO]: ==========================================
+2026-12-08T22:27:56.121Z [INFO]: 🖥️ Host: localhost
+2026-12-08T22:27:56.121Z [INFO]: 📊 Database: homefixtures
+2026-12-08T22:27:56.121Z [INFO]: 🔢 Port: 27017
+2026-12-08T22:27:56.134Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T22:27:56.140Z [INFO]: 📁 Collections: 8
+2026-12-08T22:32:24.143Z [INFO]: [admin.updateCompanyLogo] incoming
+2026-12-08T22:33:08.957Z [INFO]: [admin.updateProfile] incoming
+2026-12-08T22:42:01.741Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-08T22:42:08.713Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T22:42:08.715Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T22:42:08.715Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T22:42:09.206Z [INFO]: ==========================================
+2026-12-08T22:42:09.207Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T22:42:09.207Z [INFO]: ==========================================
+2026-12-08T22:42:09.208Z [INFO]: 🖥️ Host: localhost
+2026-12-08T22:42:09.208Z [INFO]: 📊 Database: homefixtures
+2026-12-08T22:42:09.208Z [INFO]: 🔢 Port: 27017
+2026-12-08T22:42:09.250Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T22:42:09.265Z [INFO]: 📁 Collections: 8
+2026-12-08T23:24:59.461Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
+2026-12-08T23:26:46.031Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T23:26:46.034Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T23:26:46.034Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T23:26:46.581Z [INFO]: ==========================================
+2026-12-08T23:26:46.581Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T23:26:46.582Z [INFO]: ==========================================
+2026-12-08T23:26:46.582Z [INFO]: 🖥️ Host: localhost
+2026-12-08T23:26:46.582Z [INFO]: 📊 Database: homefixtures
+2026-12-08T23:26:46.582Z [INFO]: 🔢 Port: 27017
+2026-12-08T23:26:46.594Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T23:26:46.603Z [INFO]: 📁 Collections: 8
+2026-12-08T23:48:08.774Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-08T23:48:08.776Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-08T23:48:08.777Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-08T23:48:09.231Z [INFO]: ==========================================
+2026-12-08T23:48:09.232Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-08T23:48:09.232Z [INFO]: ==========================================
+2026-12-08T23:48:09.232Z [INFO]: 🖥️ Host: localhost
+2026-12-08T23:48:09.232Z [INFO]: 📊 Database: homefixtures
+2026-12-08T23:48:09.232Z [INFO]: 🔢 Port: 27017
+2026-12-08T23:48:09.245Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-08T23:48:09.251Z [INFO]: 📁 Collections: 8
+2026-12-09T00:04:49.859Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T00:04:49.861Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-09T00:04:49.862Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-09T00:04:50.296Z [INFO]: ==========================================
+2026-12-09T00:04:50.296Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T00:04:50.296Z [INFO]: ==========================================
+2026-12-09T00:04:50.297Z [INFO]: 🖥️ Host: localhost
+2026-12-09T00:04:50.297Z [INFO]: 📊 Database: homefixtures
+2026-12-09T00:04:50.297Z [INFO]: 🔢 Port: 27017
+2026-12-09T00:04:50.308Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T00:04:50.313Z [INFO]: 📁 Collections: 8
+2026-12-09T00:13:43.944Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T00:13:43.947Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-09T00:13:43.947Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-09T00:13:44.709Z [INFO]: ==========================================
+2026-12-09T00:13:44.709Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T00:13:44.709Z [INFO]: ==========================================
+2026-12-09T00:13:44.710Z [INFO]: 🖥️ Host: localhost
+2026-12-09T00:13:44.710Z [INFO]: 📊 Database: homefixtures
+2026-12-09T00:13:44.710Z [INFO]: 🔢 Port: 27017
+2026-12-09T00:13:44.722Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T00:13:44.731Z [INFO]: 📁 Collections: 8
+2026-12-09T00:36:49.146Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T00:36:49.149Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-09T00:36:49.149Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-09T00:36:49.601Z [INFO]: ==========================================
+2026-12-09T00:36:49.601Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T00:36:49.601Z [INFO]: ==========================================
+2026-12-09T00:36:49.602Z [INFO]: 🖥️ Host: localhost
+2026-12-09T00:36:49.602Z [INFO]: 📊 Database: homefixtures
+2026-12-09T00:36:49.602Z [INFO]: 🔢 Port: 27017
+2026-12-09T00:36:49.614Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T00:36:49.622Z [INFO]: 📁 Collections: 8
+2026-12-09T01:01:21.223Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T01:01:21.226Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-09T01:01:21.226Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-09T01:01:21.787Z [INFO]: ==========================================
+2026-12-09T01:01:21.787Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T01:01:21.787Z [INFO]: ==========================================
+2026-12-09T01:01:21.787Z [INFO]: 🖥️ Host: localhost
+2026-12-09T01:01:21.787Z [INFO]: 📊 Database: homefixtures
+2026-12-09T01:01:21.788Z [INFO]: 🔢 Port: 27017
+2026-12-09T01:01:21.799Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T01:01:21.807Z [INFO]: 📁 Collections: 8
+2026-12-09T01:01:59.478Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T01:01:59.481Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-09T01:01:59.481Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-09T01:01:59.961Z [INFO]: ==========================================
+2026-12-09T01:01:59.962Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T01:01:59.962Z [INFO]: ==========================================
+2026-12-09T01:01:59.962Z [INFO]: 🖥️ Host: localhost
+2026-12-09T01:01:59.962Z [INFO]: 📊 Database: homefixtures
+2026-12-09T01:01:59.962Z [INFO]: 🔢 Port: 27017
+2026-12-09T01:01:59.975Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T01:01:59.982Z [INFO]: 📁 Collections: 8
+2026-12-09T01:02:20.817Z [INFO]: 🔌 Attempting to connect to MongoDB...
+2026-12-09T01:02:20.820Z [INFO]: 📦 Using database: Local MongoDB
+2026-12-09T01:02:20.820Z [INFO]: 📝 Connection URI: mongodb://localhost:27017/homefixtures
+2026-12-09T01:02:21.309Z [INFO]: ==========================================
+2026-12-09T01:02:21.310Z [INFO]: ✅ MongoDB Connected Successfully!
+2026-12-09T01:02:21.310Z [INFO]: ==========================================
+2026-12-09T01:02:21.310Z [INFO]: 🖥️ Host: localhost
+2026-12-09T01:02:21.310Z [INFO]: 📊 Database: homefixtures
+2026-12-09T01:02:21.310Z [INFO]: 🔢 Port: 27017
+2026-12-09T01:02:21.325Z [INFO]: 🏓 MongoDB ping successful!
+2026-12-09T01:02:21.373Z [INFO]: 📁 Collections: 8
+2026-12-09T01:44:32.177Z [INFO]: [email] sent
+2026-12-09T01:56:40.939Z [INFO]: 🛑 Received SIGINT. Closing MongoDB connection...
